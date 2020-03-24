@@ -33,7 +33,7 @@ public:
 > You can find member value by '_' prefix keyword. Every member values use '_' keyword.
 > Also, function parameters alway use 'in' prefix keyword.
 
-NetworkClient declare on NetworkClient header file. This class works like connection. When any client is connected your server, The iocp-work thread create NetworkClient class instance and call abstract ConnectedHandler function.
+The NetworkClient is declared on NetworkClient header file. This class works like connection. When any client is connected your server, The iocp-work thread create NetworkClient class instance and call abstract ConnectedHandler function.
 In the same way, DisconnectedHandler called. When your server is received packet, The NetworkClient process packet using your inherited handler.
 
 Also the dokevi-server creates connections separately by port numbers. You can make connection easier using NetworkClient interface. The server can handle many kinds of connection in parallel.
