@@ -4,8 +4,9 @@ The Dokevi-Network use iocp tcp interface in windows platform. We provide visual
 
 ## Step 1 : How to create connection class?
 
-You just create dokevi-network server instance. But connection as game client made abstract class in library. 
-You have to do your connection class inherit dokevi-abstract client class.
+If you want to server, just you create dokevi-network server instance. 
+But connection as game client is made inherited class in library.
+You have to make your connection class using abstract connection class.
 
 Look at the code below.
 
@@ -28,6 +29,9 @@ public:
 	virtual void PacketHandler(unsigned int inSize, void* inData) = 0;
 };
 ```
+
+> You can find member value by '_' prefix keyword. Every member values use '_' keyword.
+> Also, function parameters alway use 'in' prefix keyword.
 
 NetworkClient declare on NetworkClient header file. This class works like connection. When any client is connected your server, The iocp-work thread create NetworkClient class instance and call abstract ConnectedHandler function.
 In the same way, DisconnectedHandler called. When your server is received packet, The NetworkClient process packet using your inherited handler.
