@@ -36,7 +36,7 @@ public:
 The NetworkClient is declared on NetworkClient header file. This class works like connection. When any client is connected to your server, The network thread create The NetworkClient class instance and call abstract ConnectedHandler function.
 In the same way, DisconnectedHandler called. When your server is received packet, The NetworkClient process packet using your inherited handler.
 
-Also the dokevi-server creates connections separately by port numbers. You can make connection easier using NetworkClient interface. The server can handle many kinds of connection in parallel.
+You can make connection easier using NetworkClient interface. Also, the dokevi-server creates connections separately by port numbers. The server can handle many kinds of connection in parallel.
 
 ### Step 2 : How to launch server?
 
