@@ -128,7 +128,7 @@ void main()
     EServerRunResult result = server.
         SetWorkerThead(iocpWorkerNum).
         SetConnectionInfo(gamePort, &CreateGameClient).
-        SetConnectionInfo(gamePort, &CreateToolClient).
+        SetConnectionInfo(toolPort, &CreateToolClient).
         Run();
 
     // result error check ... 
