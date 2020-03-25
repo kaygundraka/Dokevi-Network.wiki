@@ -147,7 +147,7 @@ void main()
 
  And then, When client requests to access server, the server call the accept handler and allocate client of the right type by ports. Also, When server send packet to client, client allocate packet from atomic-packet pool. The server reuses sockets and packets and uses minimal lock in all parts of the packet sending and receiving. 
 
- It is so power full.
+ It is so powerful.
 
 ### Step 4 : Introduce thread-safe interfaces and structures
 
