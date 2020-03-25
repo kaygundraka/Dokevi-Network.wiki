@@ -40,7 +40,109 @@ You can make connection easier using NetworkClient interface. Also, the dokevi-s
 
 ### Step 2 : How to launch server?
 
-### Step 3 : How often does the worker thread locked?
+If you want to use the dokevi-network, It is needed to initialize. First, You call function - NetworkUtils::InitializeNetwork(). Because the dokevi-network use windows network library. You can use by including InterfaceFunction.h file.
+
+```cpp
+#include <InterfaceFunction.h>
+
+using namespace Dokevi;
+
+void main()
+{
+    DokeviUtils::InitializeNetwork();
+
+    // ...
+}
+```
+
+And then, The dokevi-network framework use many managers inside. You should initialize managers.
+It is simple. Just write code below.
+
+> Dokevi::DokeviUtils::IntializeManagers(".\\settings.ini");
+
+The parameter string is server config file (as ini-type file) address. It is used by config manager. If you want to input any options, you should write options in ini file. You can use options in code by config manager easier.
+
+Also, When the server or client program is finished, you must write to below code.
+
+> Dokevi::DokeviUtils::ReleaseMembers();
+
+It release the manager's resources.
+
+The base code likes below code.
+
+```cpp
+#include <InterfaceFunction.h>
+
+using namespace Dokevi;
+
+void main()
+{
+    DokeviUtils::InitializeNetwork();
+
+    DokeviUtils::InitializeManagers(".\\settings.ini");
+
+    // some codes
+
+    DokeviUtils::ReleaseManagers();
+}
+```
+
+Now, We almost complete ready for create server. But we not yet declare connection instance alloc function.
+You should ready to declare connection alloc function seperatly by ports. Look at the next example code.
+
+```cpp
+// 1. Declare example alloc function
+void* CreateGameClient(TCPSocket* inSocket) // Must be same function-declare type
+{
+    return new MyCode::GameClient(inSocket); // this class inherit NetworkClient class
+}
+
+// 1-1. In same way, declare alloc function
+void* CreateWebToolClient(TCPSocket* inSocket)
+{
+    return new MyCode::WebToolClient(inSocket); // this class inherit NetworkClient class
+}
+```
+
+The preparations are complete. you create server instance and run with connection alloc handler.
+> If you use config managers, it helps you to use options eaiser.
+
+```cpp
+#include <InterfaceFunction.h>
+
+using namespace Dokevi;
+
+// declar connection alloc functions
+
+void main()
+{
+    DokeviUtils::InitializeNetwork();
+
+    DokeviUtils::InitializeManagers(".\\settings.ini");
+
+    DokeviServer server;
+
+    const int iocpWorkerNum = ConfigMgr->GetInt("System"/*section*/, "IOThread"/*value*/);
+    const int gamePort = ConfigMgr->GetInt("System"/*section*/, "GamePort"/*value*/);
+    const int toolPort = ConfigMgr->GetInt("System"/*section*/, "ToolPort"/*value*/);
+
+    EServerRunResult result = server.
+        SetWorkerThead(iocpWorkerNum).
+        SetConnectionInfo(gamePort, &CreateGameClient).
+        SetConnectionInfo(gamePort, &CreateToolClient).
+        Run();
+
+    // result error check ... 
+
+    // loop game logic or sleep.
+
+    DokeviUtils::ReleaseManagers();
+}
+```
+
+The DokeviServer Run fucntion is not loop function. You should do game loop logic or sleep the main thread.
+
+### Step 3 : How to work iocp thread in dokevi-server?
 
 ### Step 4 : Introduce thread-safe interfaces and structures
 
