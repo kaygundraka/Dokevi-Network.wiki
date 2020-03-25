@@ -140,7 +140,7 @@ void main()
 }
 ```
 
-The DokeviServer Run fucntion is not loop function. You should do game loop logic or sleep the main thread.
+The DokeviServer Run fucntion is not loop function. You should do game loop logic or sleep the main thread. The DokeviServer provides network handler logic, but it is can't helps game logic to process. 
 
 ### Step 3 : How to work iocp thread in dokevi-server?
 
