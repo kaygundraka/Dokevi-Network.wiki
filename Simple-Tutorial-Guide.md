@@ -149,8 +149,11 @@ void main()
 
  It is so powerful.
 
-### Step 4 : Introduce thread-safe interfaces and structures
+### Step 4 : Write log using LogManager(spdlog) easier
 
-### Step 5 : Write log using LogManager(spdlog) easier
+ The dokevi-server uses spdlog library. The spdlog very easy to write log messages to cmd window and text files. The dokevi-server include spdlog warpping class called LogManager. It easies to use.
 
-### Step 6 : Using Custom exception handler and Create Minidump
+> LOG_TRACE("text %d ...", &param1, &param2 ... &param3);
+> Function Types : LOG_TRACE, LOG_DEBUG, LOG_INFO, LOG_WARN, LOG_ERROR, LOG_CRITICAL
+
+ You can use any types do you want. But LOG_CRITICAL makes force crash the program. Use the carefully.
