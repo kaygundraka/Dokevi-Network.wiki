@@ -1,10 +1,16 @@
 This wiki page provides informations about Dokevi-Network subjects. You can learn to use this library. It is so easy and powerful. The subjects indexs is same as next.
 
+## About Setting
+The seeting section introduces using library basic guide and config file informations.
+- Using library basic guide
+- Config file (= ini files) informations
+
 ## About Network
 The network section introduces how to work iocp threads and use packets.
 - TCPSocket
 - PacketSelector
 - DokeviiServer
+- Independence Client
 
 ## About Record
 The record section introduces how to create report and minidump when server is dead. Also, You can get how to write log using LogManager.
@@ -20,7 +26,6 @@ The thread section includes lock model informations(read-write lock, multi-depth
 
 ## Utils
 The utils section includes various convenience functions.
-- ConfigManager
 - ISingleton
 - ProgressLock
 - RandGenerator
