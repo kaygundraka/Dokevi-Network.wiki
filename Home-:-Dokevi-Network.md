@@ -1,4 +1,3 @@
-# Dokevi-Network
 > The Dokevi-Network helps you make c++ network game client and server easier.
 
 ![version](https://img.shields.io/badge/alpha-v1.0.0-blue.svg)
