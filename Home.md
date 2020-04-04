@@ -11,8 +11,7 @@ This wiki page provides informations about Dokevi-Network subjects. You can lear
 
 > The network section introduces how to work iocp threads and use packets.
 
-- TCPSocket
-- PacketSelector
+- TCPSocket And PacketSelector
 - DokeviServer
 - Independence Client
 
