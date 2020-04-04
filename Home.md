@@ -19,7 +19,7 @@ This project include spdlog library. (MIT License Open Source Library)
 + Provide tiny and simple c++ network game framework.
 + Logs, dumps and records make it easy to find bugs.
 
-## Subjects
+# Wiki Subjects
 
 This wiki page provides informations about Dokevi-Network subjects. You can learn to use this library. It is so easy and powerful. The subjects indexs is same as next.
 
