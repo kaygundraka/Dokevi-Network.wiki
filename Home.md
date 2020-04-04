@@ -2,14 +2,14 @@ This wiki page provides informations about Dokevi-Network subjects. You can lear
 
 ## About Setting
 The seeting section introduces using library basic guide and config file informations.
-- Using library basic guide
+- Basic guide
 - Config file (= ini files) informations
 
 ## About Network
 The network section introduces how to work iocp threads and use packets.
 - TCPSocket
 - PacketSelector
-- DokeviiServer
+- DokeviServer
 - Independence Client
 
 ## About Record
