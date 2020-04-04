@@ -19,10 +19,10 @@ This wiki page provides informations about Dokevi-Network subjects. You can lear
 
 > The record section introduces how to create report and minidump when server is dead. Also, You can get how to write log using LogManager.
 
-- LogManager
 - StackTracer
 - LockStackTracer
 - DokeviException (Minidump and Crash-Report)
+- LogManager
 
 ## About Thread
 
