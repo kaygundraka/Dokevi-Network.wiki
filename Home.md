@@ -13,7 +13,7 @@ This wiki page provides informations about Dokevi-Network subjects. You can lear
 
 - TCPSocket And PacketSelector
 - DokeviServer
-- Independence Client
+- IndependentNetworkClient
 
 ## About Record
 
