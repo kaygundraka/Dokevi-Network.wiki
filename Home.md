@@ -1,7 +1,7 @@
 This wiki page provides informations about Dokevi-Network subjects. You can learn to use this library. It is so easy and powerful. The subjects indexs is same as next.
 
 ## About Basic
-The seeting section introduces using library basic guide and config file informations.
+The Basic section introduces using library basic guide and config file informations.
 - Basic guide
 - Config file (= ini files) informations
 
