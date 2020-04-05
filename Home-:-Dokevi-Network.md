@@ -13,7 +13,7 @@ This project include spdlog library. (MIT License Open Source Library)
 ## Features
 
 + Provide windows-iocp based multi-connections tcp server. (React Type Server)
-+ Provide independece abstract network client.
++ Provide independence abstract network client.
 + Provide some utils as structures and interfaces.
 + Provide tiny and simple c++ network framework.
 + Logs, dumps and records make it easy to find bugs.
@@ -24,7 +24,7 @@ This wiki page provides informations about Dokevi-Network subjects. You can lear
 
 ## About Basic
 
-> The Basic section introduces using library basic guide and config file informations.
+> The basic section introduces using library basic guide and config file informations.
 
 - Basic guide
 - Config file (= ini files) informations
