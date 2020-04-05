@@ -15,7 +15,7 @@ This project include spdlog library. (MIT License Open Source Library)
 + Provide windows-iocp based multi-connections tcp server. (React Type Server)
 + Provide independece abstract network client.
 + Provide some utils as structures and interfaces.
-+ Provide tiny and simple c++ network game framework.
++ Provide tiny and simple c++ network framework.
 + Logs, dumps and records make it easy to find bugs.
 
 # Wiki Subjects
